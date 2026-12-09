@@ -6,7 +6,7 @@
   I build modern, scalable web applications with a <b>frontend-first mindset</b>,<br/>
   and I'm growing my specialization in <b>integrating AI-powered solutions</b> into software products.
 </p>
-
+<h2 align="center">NEW PROJECTS COMING SOON ! 🚀🚀🚀 </h2>
 ***
 🧑‍💻 About Me
 
