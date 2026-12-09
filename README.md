@@ -84,6 +84,13 @@ AI coding tools I use:
   <img src="https://img.shields.io/badge/Pi-000000?style=for-the-badge&logo=pi&logoColor=white" alt="Pi" />
 </p>
 
+Automation tools I use:
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier" />
+</p>
+
 🧰 Tools & Infrastructure
 
 <p>
@@ -93,12 +100,4 @@ AI coding tools I use:
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-</p>
-
-***
-📫 Let's Connect
-
-<p>
-  <a href="mailto:natan.gorodischer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/natangorodischer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
