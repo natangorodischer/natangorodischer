@@ -76,6 +76,14 @@
   <img src="https://img.shields.io/badge/API_Integrations-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="API Integrations" />
 </p>
 
+AI coding tools I use:
+
+<p>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Pi-000000?style=for-the-badge&logo=pi&logoColor=white" alt="Pi" />
+</p>
+
 🧰 Tools & Infrastructure
 
 <p>
@@ -94,5 +102,3 @@
   <a href="mailto:natan.gorodischer@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/natangorodischer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
-
-
